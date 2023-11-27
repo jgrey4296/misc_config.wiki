@@ -1,0 +1,4 @@
+** File encoding
+file -I {}
+iconv -f {enc} -t {enc} {} > conv-{}
+

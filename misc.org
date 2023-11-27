@@ -1,0 +1,17 @@
+* Links
+https://www.whocanuse.com/
+[[https://www.futureboy.us/pgp.html][GPG General Howto]]
+https://pandoc.org/
+[[https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html][godot docs]]
+
+https://docs.soliditylang.org/en/latest/introduction-to-smart-contracts.html#simple-smart-contract
+https://nixos.org/manual/nix/stable/
+https://www.ledger-cli.org/index.html
+https://github.com/tmux/tmux/wiki/Getting-Started
+https://github.com/realgud/realgud/
+https://jblevins.org/projects/deft/
+https://github.com/pashky/restclient.el
+https://github.com/skeeto/elfeed
+https://www.howtogeek.com/671422/how-to-use-tmux-on-linux-and-why-its-better-than-screen/
+https://construct.readthedocs.io/en/latest/
+https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly
